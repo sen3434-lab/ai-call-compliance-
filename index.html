@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Voice Agent Compliance Pack — 12-state recording consent, TCPA, EU AI Act, Korea</title>
+<meta name="description" content="Put an AI phone agent on the line without wiretap, TCPA or AI-disclosure exposure. 12-state consent matrix, 13 opening lines, consent log, client addendum and a 30-minute audit. For AI receptionist agencies and SMBs.">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="canonical" href="https://sen3434-lab.github.io/ai-call-compliance/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"AI Voice Agent Compliance Pack",
+"description":"US 12-state call recording consent, TCPA AI-voice rules, EU AI Act Article 50 and Korea AI framework, with scripts, consent log, client addendum and audit.",
+"brand":{"@type":"Brand","name":"Ozma Labs"},
+"offers":{"@type":"Offer","price":"19","priceCurrency":"USD","availability":"https://schema.org/InStock"}}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">Ozma <span>Labs</span> · AI Call Compliance</div>
+    <nav class="links">
+      <a href="#builder">Disclosure builder</a>
+      <a href="two-party-consent-states.html">12 states</a>
+      <a href="ai-call-disclosure-scripts.html">Scripts</a>
+      <a href="tcpa-ai-voice.html">TCPA</a>
+      <a href="ko/">한국어</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="wrap hero">
+  <div class="kicker">For AI receptionist and voice agent agencies</div>
+  <h1>Your AI receptionist sounds human.<br>In 12 states, that is the <em>problem</em>.</h1>
+  <p class="lede">
+    An AI voice agent is an “artificial voice” under federal law, a recording device in most stacks,
+    and a regulated AI system in the EU and Korea. One call triggers three regimes. Twelve US states
+    require every party’s consent or knowledge before a phone call is recorded — and a disclosure
+    that is spoken before the recording starts does not count.
+  </p>
+  <p class="meta">v1.0 · 8 December 2026 · 35-page pack + editable documents · statutes cited, scripts written</p>
+</div>
+
+<section id="builder">
+  <div class="wrap">
+    <h2>Build a compliant opening line in 10 seconds</h2>
+    <p class="sub">Free, runs in your browser, nothing is sent anywhere. Pick your call type and the state or country you call, and get the line plus the reason it is written that way.</p>
+
+    <div class="builder">
+      <div class="head">
+        <strong>Disclosure builder</strong>
+        <span>US all-party states · EU/UK · Korea</span>
+      </div>
+      <div class="body">
+        <div class="controls">
+          <div class="field">
+            <label for="lang">Language</label>
+            <select id="lang">
+              <option value="en">English</option>
+              <option value="ko">한국어</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="direction">Call type</label>
+            <select id="direction">
+              <option value="inbound">Inbound (customer calls you)</option>
+              <option value="outbound_info">Outbound · appointment or follow-up</option>
+              <option value="outbound_marketing">Outbound · marketing</option>
+              <option value="voicemail">Voicemail message</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="region">Where the caller is</label>
+            <select id="region">
+              <option value="CA">California</option>
+              <option value="CT">Connecticut</option>
+              <option value="DE">Delaware</option>
+              <option value="FL">Florida</option>
+              <option value="IL">Illinois</option>
+              <option value="MD">Maryland</option>
+              <option value="MA">Massachusetts</option>
+              <option value="MT">Montana</option>
+              <option value="NV">Nevada</option>
+              <option value="NH">New Hampshire</option>
+              <option value="PA">Pennsylvania</option>
+              <option value="WA">Washington</option>
+              <option value="US-other">Another US state</option>
+              <option value="EU">EU</option>
+              <option value="UK">United Kingdom</option>
+              <option value="KR">Korea</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="recording">Recording</label>
+            <select id="recording">
+              <option value="on">Recording and transcribing</option>
+              <option value="pause">Recording, but can pause on request</option>
+              <option value="off">Not recording anything</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="business">Business name</label>
+            <input id="business" placeholder="{business}" style="width:100%;padding:9px 10px;font-size:14px;border:1px solid var(--line);border-radius:9px;">
+          </div>
+          <div class="field">
+            <label for="agent">Agent name</label>
+            <input id="agent" placeholder="Ava" style="width:100%;padding:9px 10px;font-size:14px;border:1px solid var(--line);border-radius:9px;">
+          </div>
+        </div>
+
+        <div class="output">
+          <div>
+            <span class="tag" id="dirTag">inbound</span>
+            <span class="tag" id="regionTag">CA</span>
+          </div>
+          <div class="line-out" id="lineOut">…</div>
+          <div class="actions">
+            <button id="copyBtn">Copy line</button>
+            <a class="btn ghost" href="#pricing">Get the full pack</a>
+          </div>
+          <div class="notes">
+            <strong>Why it is written this way</strong>
+            <ul id="noteList"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Three regimes, one call</h2>
+    <p class="sub">Most agencies handle one of these and discover the other two in a demand letter.</p>
+    <div class="grid three">
+      <div class="card">
+        <h3>State wiretap law</h3>
+        <p>Twelve states require every party’s consent or knowledge before a phone call is recorded. Maryland, Pennsylvania, Massachusetts and New Hampshire carry felony exposure. California gives a $5,000-per-violation civil remedy.</p>
+      </div>
+      <div class="card">
+        <h3>Federal TCPA</h3>
+        <p>Since February 2024, AI-generated voices are “artificial” voices (FCC 24-17), so consent rules apply. Identity at the start, a callable number, an opt-out within two seconds for telemarketing.</p>
+      </div>
+      <div class="card">
+        <h3>AI transparency</h3>
+        <p>EU AI Act Article 50 has applied since 2 August 2026. Korea’s AI framework has applied since 22 January 2026, with prior-notice and output-labelling duties and a KRW 30 million fine ceiling.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What the pack gives you</h2>
+    <p class="sub">Written to be used on Monday, not admired. Every part ends in something you paste, sign or delete.</p>
+    <div class="grid two">
+      <div>
+        <ul class="checks">
+          <li><strong>The 12-state matrix</strong> with the statutory limb that decides each answer — including why California Penal Code 632 alone is the wrong section to quote.</li>
+          <li><strong>13 opening lines</strong> for inbound, outbound, marketing, voicemail, refusal, transfer, EU/UK and Korea.</li>
+          <li><strong>Consent mechanics</strong>: what counts as consent, the four refusal paths, revocation after FCC 26-67, and an 11-field consent log.</li>
+          <li><strong>TCPA in 2026</strong>: FCC 24-17, the still-unfinished AI disclosure rule, and the Fifth Circuit split from February 2026.</li>
+        </ul>
+      </div>
+      <div>
+        <ul class="checks">
+          <li><strong>EU AI Act Article 50 + GDPR</strong>: nine-item recording checklist.</li>
+          <li><strong>Korea</strong>: AI 기본법 제31조, 통신비밀보호법 and 개인정보보호법, with Korean wording.</li>
+          <li><strong>Agency ↔ client addendum</strong>, 12 clauses, with schedules — editable DOCX.</li>
+          <li><strong>Vendor questions, a 30-minute audit, a 7-day deployment plan</strong>, incident response and ten sentences your agent must never say.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="grid two">
+      <div>
+        <h2>Start with the free sample</h2>
+        <p class="sub">Five opening lines, the 12-state list, and the one checklist item that fails first. No sign-up form.</p>
+        <p><a class="btn ghost" href="https://senator54.gumroad.com/l/ai-call-disclosure-starter" data-cart="free">Download free sample (PDF)</a></p>
+        <p class="small">The free sample is the first four pages of the pack. If it does not tell you something you did not know about your own agent, do not buy the pack.</p>
+      </div>
+      <div>
+        <h2>Full pack</h2>
+        <div class="price"><span class="now">$19</span></div>
+        <p class="sub">Launch price — $29 after the launch. One-time, no subscription. 35-page PDF plus editable Markdown and DOCX so your counsel can redline it.</p>
+        <p><a class="btn" href="https://senator54.gumroad.com/l/ai-call-compliance" data-cart="full">Get the pack</a></p>
+        <p class="small">Korean edition (₩14,900) is sold separately for agencies selling to Korean SMBs — <a href="https://ctee.kr/item/store/121219">크티</a> · <a href="https://smartstore.naver.com/ozfortune/products/13935435970">스마트스토어</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Questions agencies ask</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>My platform says it handles compliance. Is this still needed?</h3>
+        <p>Platforms give you the dial tone, not the disclosure. Ask your vendor four questions from the pack: can recording pause mid-call, is the recording start timestamp exposed, is training on customer audio on by default, and which region stores the audio. The answers decide your posture.</p>
+      </div>
+      <div class="card">
+        <h3>Is this legal advice?</h3>
+        <p>No. It is an operational document that cites the statutes, writes the scripts and drafts the contract clauses, so a lawyer can review in an hour instead of building from zero. Korea and EU sections are summaries with sources.</p>
+      </div>
+      <div class="card">
+        <h3>Does it cover health, finance or debt collection calls?</h3>
+        <p>No. HIPAA, FDCPA, FCRA, GLBA and telemarketing sales-rule specifics are outside scope. The pack says so on its first page and in the appendix, because an agency that assumes coverage is worse off than one that knows the gap.</p>
+      </div>
+      <div class="card">
+        <h3>How often does it go stale?</h3>
+        <p>Three things move fastest: the FCC’s pending AI-disclosure rule, new all-party states, and your vendor’s sub-processor list. The pack has a quarterly checklist for exactly those three.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="callout warn">
+      <strong>One sentence worth more than the rest:</strong> if a caller says “stop recording” and your platform cannot stop, say so and transfer to a person who can take the call without recording. An exit you offer and cannot honour is worse than no exit at all.
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Ozma Labs</strong> · AI Voice Agent Compliance Pack v1.0 · 8 December 2026</p>
+    <p>This site and the pack are operational documents, not legal advice, and do not create a lawyer-client relationship. Statutes, regulator guidance and vendor behaviour change; the pack lists what was read and when. Consult counsel before relying on it for a specific deployment.</p>
+    <p><a href="two-party-consent-states.html">Two-party consent states</a> · <a href="ai-call-disclosure-scripts.html">Disclosure scripts</a> · <a href="tcpa-ai-voice.html">TCPA and AI voices</a> · <a href="ko/">한국어 안내</a></p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

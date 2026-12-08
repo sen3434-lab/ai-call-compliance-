@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 통화 컴플라이언스 — AI 기본법 제31조·통신비밀보호법·미국 12개 주 녹음 동의</title>
+<meta name="description" content="AI 전화 상담원을 고객사에 구축·판매하는 대행사를 위한 실무 자료. AI 기본법 제31조 사전고지, 통신비밀보호법 녹음, 미국 12개 주 전원 동의, 오프닝 문구와 고객사 계약 특약까지.">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="canonical" href="https://sen3434-lab.github.io/ai-call-compliance/ko/">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">Ozma <span>Labs</span> · AI 통화 컴플라이언스</div>
+    <nav class="links">
+      <a href="../index.html">English</a>
+      <a href="#builder">문구 만들기</a>
+      <a href="#inside">구성</a>
+      <a href="#faq">Q&amp;A</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="wrap hero">
+  <div class="kicker">AI 리셉셔니스트·음성 에이전트 대행사용</div>
+  <h1>“사람처럼 들린다”가<br>가장 위험한 <em>판매 문구</em>입니다.</h1>
+  <p class="lede">
+    AI 음성은 연방법상 '인공 음성'이고, 대부분의 스택에서 '녹음 장치'이며, EU와 한국에서는 '규율 대상 AI'입니다.
+    통화 한 건에 세 개의 규제가 동시에 걸립니다. 미국 12개 주는 녹음 전 전원의 동의 또는 인지를 요구하고,
+    녹음이 시작된 뒤에 한 안내는 안내로 인정되지 않습니다.
+  </p>
+  <p class="meta">v1.0 · 2026년 12월 8일 · 본문 35쪽(영문) + 한국어판 23쪽 · 조문 인용·문구·계약 특약 포함</p>
+</div>
+
+<section id="builder">
+  <div class="wrap">
+    <h2>10초 만에 적법한 오프닝 문구 만들기</h2>
+    <p class="sub">브라우저에서만 동작하고 아무것도 전송하지 않습니다. 통화 유형과 상대 지역을 고르면 문구와 그렇게 쓴 이유가 나옵니다.</p>
+
+    <div class="builder">
+      <div class="head">
+        <strong>문구 빌더</strong>
+        <span>한국 · 미국 12개 주 · EU/영국</span>
+      </div>
+      <div class="body">
+        <div class="controls">
+          <div class="field">
+            <label for="lang">언어</label>
+            <select id="lang">
+              <option value="ko" selected>한국어</option>
+              <option value="en">English</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="direction">통화 유형</label>
+            <select id="direction">
+              <option value="inbound">인바운드 (고객이 전화)</option>
+              <option value="outbound_info">아웃바운드 · 예약·안내</option>
+              <option value="outbound_marketing">아웃바운드 · 마케팅</option>
+              <option value="voicemail">보이스메일</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="region">상대 지역</label>
+            <select id="region">
+              <option value="KR">한국</option>
+              <option value="CA">미국 · 캘리포니아</option>
+              <option value="CT">미국 · 코네티컷</option>
+              <option value="DE">미국 · 델라웨어</option>
+              <option value="FL">미국 · 플로리다</option>
+              <option value="IL">미국 · 일리노이</option>
+              <option value="MD">미국 · 메릴랜드</option>
+              <option value="MA">미국 · 매사추세츠</option>
+              <option value="MT">미국 · 몬태나</option>
+              <option value="NV">미국 · 네바다</option>
+              <option value="NH">미국 · 뉴햄프셔</option>
+              <option value="PA">미국 · 펜실베이니아</option>
+              <option value="WA">미국 · 워싱턴</option>
+              <option value="US-other">미국 · 그 외 주</option>
+              <option value="EU">EU</option>
+              <option value="UK">영국</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="recording">녹음</label>
+            <select id="recording">
+              <option value="on">녹음·전사 중</option>
+              <option value="pause">녹음하지만 요청 시 정지 가능</option>
+              <option value="off">녹음하지 않음</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="business">사업자명</label>
+            <input id="business" placeholder="{business}" style="width:100%;padding:9px 10px;font-size:14px;border:1px solid var(--line);border-radius:9px;">
+          </div>
+          <div class="field">
+            <label for="agent">에이전트 이름</label>
+            <input id="agent" placeholder="에이비" style="width:100%;padding:9px 10px;font-size:14px;border:1px solid var(--line);border-radius:9px;">
+          </div>
+        </div>
+
+        <div class="output">
+          <div>
+            <span class="tag" id="dirTag">inbound</span>
+            <span class="tag" id="regionTag">KR</span>
+          </div>
+          <div class="line-out" id="lineOut">…</div>
+          <div class="actions">
+            <button id="copyBtn">문구 복사</button>
+            <a class="btn ghost" href="#inside">전체 팩 구성 보기</a>
+          </div>
+          <div class="notes">
+            <strong>왜 이렇게 썼나</strong>
+            <ul id="noteList"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="inside">
+  <div class="wrap">
+    <h2>팩에 들어 있는 것</h2>
+    <p class="sub">읽고 감탄하는 문서가 아니라, 월요일에 붙여 넣고 서명하고 지울 수 있는 문서로 썼습니다.</p>
+    <div class="grid two">
+      <div>
+        <ul class="checks">
+          <li><strong>AI 기본법 제31조</strong> — 사전 고지·결과물 표시·가상 결과물 고지를 분리한 대응표와 시행령 제23조의 방법</li>
+          <li><strong>통신비밀보호법·개인정보보호법</strong> — 녹음, 위탁, 국외이전, 처리방침 문구 초안</li>
+          <li><strong>미국 12개 주 매트릭스</strong> — 조문과, 판단을 가르는 단서(캘리포니아 632.7 함정 포함)</li>
+          <li><strong>오프닝 문구 13종</strong> — 인바운드·아웃바운드·마케팅·보이스메일·거절·전환·EU</li>
+        </ul>
+      </div>
+      <div>
+        <ul class="checks">
+          <li><strong>동의·거절·철회</strong> — 네 가지 거절 경로, FCC 26-67 이후 수신거부, 11개 필드 로그</li>
+          <li><strong>고객사 계약 특약 12개</strong> — 서명 가능한 형태, 별표 3종, 편집용 DOCX</li>
+          <li><strong>업체 점검 질문 12개</strong> — 녹음 정지, 리전, 학습 기본값, 삭제 확인</li>
+          <li><strong>30분 점검표·7일 배포 계획·사고 대응</strong>, 그리고 절대 하면 안 되는 말 10가지</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="grid two">
+      <div>
+        <h2>먼저 무료 샘플</h2>
+        <p class="sub">오프닝 문구 5개, 12개 주 목록, 그리고 가장 먼저 무너지는 점검 항목 하나. 회원가입 없음.</p>
+        <p><a class="btn ghost" href="./AI-통화-오프닝-문구-5개.pdf" data-cart="free-ko">무료 샘플 받기 (PDF)</a></p>
+      </div>
+      <div>
+        <h2>한국어판</h2>
+        <div class="price"><span class="now">₩14,900</span></div>
+        <p class="sub">런치 특가 — 이후 29,000원. 23쪽 PDF + 편집용 Markdown·DOCX. 국내 대행사가 국내 소상공인에게 파는 경우를 기준으로 썼습니다.</p>
+        <p><a class="btn" href="https://ctee.kr/item/store/121219" data-cart="ko">한국어판 구매 (크티)</a></p>
+        <p class="small">스마트스토어에서도 같은 가격으로 판매합니다 — <a href="https://smartstore.naver.com/ozfortune/products/13935435970">스마트스토어 상품 페이지</a>. 영문판($19)은 미국·EU 고객을 받는 대행사용이며 별도 판매합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>자주 묻는 질문</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>“한국은 1인 동의라 안내가 필요 없다던데요.”</h3>
+        <p>당사자로서 녹음할 수는 있습니다. 다만 개인정보보호법상 투명성 의무는 그대로이고, 2026년 1월 22일부터 AI 기본법 제31조의 사전 고지가 붙었습니다. 한 문장이면 두 논쟁이 사라집니다.</p>
+      </div>
+      <div class="card">
+        <h3>플랫폼이 알아서 해 준다던데요.</h3>
+        <p>플랫폼은 발신음을 주지, 고지를 주지 않습니다. 네 가지만 물어보세요. 통화 중 녹음 정지가 되는지, 녹음 시작 시각이 노출되는지, 고객 음성 학습이 기본값인지, 오디오가 어느 리전에 저장되는지.</p>
+      </div>
+      <div class="card">
+        <h3>법률 자문인가요?</h3>
+        <p>아닙니다. 조문을 인용하고, 문구를 써 두고, 계약 조항을 초안으로 만들어 변호사 검토를 한 시간으로 줄이는 운영 문서입니다.</p>
+      </div>
+      <div class="card">
+        <h3>의료·금융 상담도 되나요?</h3>
+        <p>안 됩니다. HIPAA, FDCPA, FCRA, GLBA와 텔레마케팅 판매규칙 세부는 범위 밖이며, 팩 첫 장과 부록에 그렇게 적어 두었습니다. 덮는다고 가정하는 대행사가 더 위험합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="callout warn">
+      <strong>이 팩에서 가장 값어치 있는 한 문장:</strong> 상대가 “녹음하지 마세요”라고 했는데 플랫폼이 멈출 수 없다면, 멈출 수 없다고 말하고 녹음 없이 받을 수 있는 사람에게 넘기세요. 지킬 수 없는 거절 경로를 제시하는 것이 아예 없는 것보다 나쁩니다.
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Ozma Labs</strong> · AI 통화 컴플라이언스 팩 v1.0 · 2026년 12월 8일</p>
+    <p>이 사이트와 자료는 운영 문서이며 법률 자문이 아니고, 변호사-의뢰인 관계를 만들지 않습니다. 법령과 감독기관 지침은 바뀔 수 있으며, 팩에는 무엇을 언제 확인했는지 적어 두었습니다. 특정 배포에 적용하기 전에 변호사 검토를 받으세요.</p>
+    <p><a href="../index.html">English</a> · <a href="../two-party-consent-states.html">미국 12개 주</a> · <a href="../ai-call-disclosure-scripts.html">문구 모음</a></p>
+  </div>
+</footer>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>

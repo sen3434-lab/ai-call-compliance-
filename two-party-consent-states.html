@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two-party consent states for AI call recording (2026): the 12 states, the statutes, the traps</title>
+<meta name="description" content="Twelve US states require all-party consent or knowledge for phone call recording in 2026: CA, CT, DE, FL, IL, MD, MA, MT, NV, NH, PA, WA. Statute text, the limbs that decide each answer, and the opening line that satisfies all twelve.">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="canonical" href="https://sen3434-lab.github.io/ai-call-compliance/two-party-consent-states.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Which states require all-party consent for phone calls?","acceptedAnswer":{"@type":"Answer","text":"Twelve states for phone calls: California, Connecticut, Delaware, Florida, Illinois, Maryland, Massachusetts, Montana, Nevada, New Hampshire, Pennsylvania and Washington. Oregon is all-party for in-person and video conversations but one-party for phone calls."}},
+{"@type":"Question","name":"Does an AI voice agent count as recording?","acceptedAnswer":{"@type":"Answer","text":"In practice yes: most voice agent stacks record or transcribe audio, and a hosted speech-to-text vendor receiving the stream is treated as a listener in California under Penal Code 631. If audio or text leaves the call, plan for all-party consent."}}]}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">Ozma <span>Labs</span> · AI Call Compliance</div>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="ai-call-disclosure-scripts.html">Scripts</a>
+      <a href="tcpa-ai-voice.html">TCPA</a>
+      <a href="ko/">한국어</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div class="kicker">Reference · updated 8 December 2026</div>
+  <h1>Two-party consent states for AI call recording</h1>
+  <p class="lede">Twelve US states require every party’s consent or knowledge before a phone call is recorded. For an AI voice agent the list matters more than it does for a human receptionist, because the agent records by default, transcribes through a vendor, and cannot honestly say it is a person.</p>
+  <p class="meta">Statutes are cited so you can check them. Nothing here is legal advice.</p>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>The list</h2>
+    <p class="sub">Phone calls only. In-person conversations follow different rules in several of these states.</p>
+    <table>
+      <thead><tr><th>State</th><th>Statute</th><th>Phone rule</th><th>The limb that decides it</th></tr></thead>
+      <tbody>
+        <tr><td>California</td><td>Penal Code 632, 632.7, 631</td><td>All-party</td><td>632 needs a “confidential communication”; 632.7 (a cellular or cordless phone at either end) has no confidentiality limb; 631 covers a vendor that learns the contents in transit</td></tr>
+        <tr><td>Connecticut</td><td>Gen. Stat. 52-570d</td><td>All-party</td><td>Recorded verbal notification, all-party written consent, or a tone about every 15 seconds</td></tr>
+        <tr><td>Delaware</td><td>11 Del. C. 1335(a)(4), 2402(c)(4)</td><td>All-party in practice</td><td>The statutes conflict and no controlling appellate ruling resolves it — follow the stricter rule</td></tr>
+        <tr><td>Florida</td><td>Fla. Stat. 934.03</td><td>All-party</td><td>934.03(2)(d) requires all parties’ prior consent; the exceptions are narrow</td></tr>
+        <tr><td>Illinois</td><td>720 ILCS 5/14-2, 14-3(j)</td><td>All-party</td><td>The offence is surreptitious recording of a private conversation; the 14-3(j) monitoring exemption is written for live operators</td></tr>
+        <tr><td>Maryland</td><td>Cts. &amp; Jud. Proc. 10-402</td><td>All-party</td><td>Recorder must be a party and all parties must consent in advance; a violation is a felony</td></tr>
+        <tr><td>Massachusetts</td><td>G.L. c. 272 § 99</td><td>All-party</td><td>“Interception” means to secretly hear or secretly record without authority from all parties</td></tr>
+        <tr><td>Montana</td><td>MCA 45-8-213</td><td>All-party knowledge</td><td>Hidden-device offence; a warning by one party then permits recording (45-8-213(2)(a)(iii))</td></tr>
+        <tr><td>Nevada</td><td>NRS 200.620 (phone), 200.650 (in person)</td><td>All-party</td><td>One-party consent only with an emergency plus later court ratification; read as all-party for calls in Lane v. Allstate (1998) and Ditech (2017)</td></tr>
+        <tr><td>New Hampshire</td><td>RSA 570-A:2</td><td>All-party</td><td>Class B felony for interception; a participant who records without telling everyone commits a misdemeanour</td></tr>
+        <tr><td>Pennsylvania</td><td>18 Pa.C.S. 5703, 5704(4), (15)</td><td>All-party</td><td>5704(4) requires all parties’ prior consent; 5704(15) is a narrow personnel monitoring exception with one-year destruction</td></tr>
+        <tr><td>Washington</td><td>RCW 9.73.030</td><td>All-party</td><td>Announcement in a reasonably effective manner, and the announcement itself must be recorded (9.73.030(3))</td></tr>
+      </tbody>
+    </table>
+    <p class="small" style="margin-top:14px">Oregon: one-party for phone calls, all participants must be informed for in-person and video conversations (ORS 165.540, 165.535). Michigan’s statute points both ways for a participant recording their own call. States absent from this table are not certified as one-party.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Three traps inside the label</h2>
+    <div class="grid three">
+      <div class="card">
+        <h3>California is not just 632</h3>
+        <p>Most guides quote 632, note that business calls are not “confidential”, and stop. Section 632.7 covers calls with a mobile phone at either end and has no confidentiality requirement. Assume all-party, always.</p>
+      </div>
+      <div class="card">
+        <h3>Washington wants it recorded</h3>
+        <p>If your IVR announces, the recording then starts, and the agent speaks after — the announcement sits outside the recording. Start recording at connect, or make the agent’s first sentence the announcement.</p>
+      </div>
+      <div class="card">
+        <h3>Silence is the offence in three states</h3>
+        <p>Illinois, Massachusetts and Montana write the offence around concealment. A clear announcement removes the element — and continuing after the caller objects creates it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The line that covers all twelve</h2>
+    <blockquote>“Hi, this is Ava, an AI assistant calling for Harbor Dental. Before we start — this call is recorded and transcribed so the team can follow up accurately. If you’d rather not be recorded, say ‘stop recording’ and I’ll continue without it or have a person call you back.”</blockquote>
+    <p class="sub" style="margin-top:14px">It identifies the agent as AI, names the business, discloses recording and transcription (the vendor is a listener under California 631), gives a refusal path and offers a human. Twelve states do not describe an announcement clause; an affirmative answer is stronger evidence than continuation, so ask once more in a short form before proceeding.</p>
+    <p><a class="btn ghost" href="index.html#builder">Build a line for your state →</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Ozma Labs</strong> · AI Voice Agent Compliance Pack v1.0 · 8 December 2026</p>
+    <p>Reference material, not legal advice. Statutes change; verify against the state legislature before relying on an entry.</p>
+    <p><a href="index.html">Home</a> · <a href="ai-call-disclosure-scripts.html">Disclosure scripts</a> · <a href="tcpa-ai-voice.html">TCPA and AI voices</a></p>
+  </div>
+</footer>
+</body>
+</html>

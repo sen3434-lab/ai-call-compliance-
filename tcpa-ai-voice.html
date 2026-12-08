@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI voice agents and the TCPA in 2026: consent, disclosure and what is still a proposal</title>
+<meta name="description" content="FCC 24-17 made AI voices 'artificial' under the TCPA. Here is what that means for an AI phone agent in 2026: consent standards, identity and opt-out duties, FCC 26-67 revocation, and the Fifth Circuit split.">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="canonical" href="https://sen3434-lab.github.io/ai-call-compliance/tcpa-ai-voice.html">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">Ozma <span>Labs</span> · AI Call Compliance</div>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="two-party-consent-states.html">12 states</a>
+      <a href="ai-call-disclosure-scripts.html">Scripts</a>
+      <a href="ko/">한국어</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div class="kicker">Federal layer · updated 8 December 2026</div>
+  <h1>AI voices under the TCPA</h1>
+  <p class="lede">In February 2024 the FCC held that AI technologies generating human voices are “artificial” voices under the TCPA. Everything the statute requires of a prerecorded call therefore applies to your agent — including the parts vendors leave out of the demo.</p>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>What is settled</h2>
+    <table>
+      <thead><tr><th>Obligation</th><th>Source</th><th>What it looks like in an agent</th></tr></thead>
+      <tbody>
+        <tr><td>Consent for the voice</td><td>47 CFR 64.1200(a)(1) (wireless, artificial voice: prior express consent), (a)(3) (residential telemarketing: prior express written consent)</td><td>The agent cannot obtain this itself; the record must exist before the call and be retrievable by phone number</td></tr>
+        <tr><td>Identity at the start</td><td>47 CFR 64.1200(b)(1)</td><td>First sentence names the business responsible, using the registered name</td></tr>
+        <tr><td>A callable number</td><td>47 CFR 64.1200(b)(2)</td><td>The agent can read out a real, answered number on request</td></tr>
+        <tr><td>Opt-out</td><td>47 CFR 64.1200(b)(3)</td><td>Accepts “stop” spoken out loud; telemarketing needs an automated opt-out within two seconds of the identification; voicemail needs a toll-free callback route</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What is still moving</h2>
+    <div class="grid three">
+      <div class="card">
+        <h3>A disclosure rule is proposed, not final</h3>
+        <p>FCC 24-84 (August 2024) would define an “AI-generated call” and require AI disclosure when obtaining consent and at the start of each call. As of October 2026 it remained a proposal — no final rule in the CFR. Build as if it is coming.</p>
+      </div>
+      <div class="card">
+        <h3>Revocation changed in September 2026</h3>
+        <p>FCC 26-67 lets callers designate an exclusive opt-out method, scopes informational-call revocation to the category, and applies a marketing opt-out to all of that caller’s marketing calls. Your agent must accept the method the caller actually uses.</p>
+      </div>
+      <div class="card">
+        <h3>One circuit reads consent differently</h3>
+        <p>The Fifth Circuit held in February 2026 (Bradford v. Sovereign Pest Control) that the statute requires only prior express consent to prerecorded calls, regardless of content. The FCC’s written-consent rule remains in the CFR. Design to the stricter reading.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Four ways agencies get this wrong</h2>
+    <div class="grid two">
+      <ul class="checks">
+        <li><strong>Callback flows.</strong> An inbound caller agreeing to a callback has consented to a callback about that matter, not an artificial-voice campaign later.</li>
+        <li><strong>“They called us.”</strong> Receiving a call is not the regulated act; initiating one is.</li>
+      </ul>
+      <ul class="checks">
+        <li><strong>Consent keyed to email.</strong> Most consent databases cannot be looked up by phone number, which is the only key a call needs.</li>
+        <li><strong>Voicemail drops.</strong> Identity, a callable number and — for marketing — an opt-out route are all required.</li>
+      </ul>
+    </div>
+    <p style="margin-top:22px"><a class="btn ghost" href="index.html#builder">Check an opening line →</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Ozma Labs</strong> · AI Voice Agent Compliance Pack v1.0 · 8 December 2026</p>
+    <p>Reference material, not legal advice. Verify against the eCFR and FCC docket before relying on a rule status.</p>
+    <p><a href="index.html">Home</a> · <a href="two-party-consent-states.html">12 states</a> · <a href="ai-call-disclosure-scripts.html">Disclosure scripts</a></p>
+  </div>
+</footer>
+</body>
+</html>
