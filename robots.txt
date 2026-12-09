@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://sen3434-lab.github.io/ai-call-compliance-/sitemap.xml
+Sitemap: https://ai-call.ozfortune.site/sitemap.xml
