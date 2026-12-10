@@ -126,6 +126,8 @@ ul.checks li:before {
 
 footer { border-top: 1px solid var(--line); padding: 30px 0 50px; font-size: 12.6px; color: var(--muted); }
 footer p { margin: 0 0 8px; }
+footer .badges-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 14px; }
+footer .badges-row img { display: block; height: 30px; width: auto; opacity: .9; }
 
 code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; background: #f2efe8; padding: 1px 5px; border-radius: 5px; }
 pre { background: #f4f1ea; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; }
